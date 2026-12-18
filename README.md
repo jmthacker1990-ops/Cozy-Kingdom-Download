@@ -1,24 +1,20 @@
 # Cozy Kingdoms downloads
 
-**Current playtest: v0.21.0 update · pending manual gameplay verification · multiplayer protocol 10**
+**Current release: v0.24.0 — Settlement and Multiplayer Update**
 
 | Download | What to do |
 |---|---|
-| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.21.0-playtest.2/CozyKingdoms-v0.21.0-Windows-Client.zip) | Extract all files to a writable folder, then run `CozyKingdoms.exe`. Keep the EXE, console companion and PCK together. |
-| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.21.0-playtest.2/CozyKingdoms-v0.21.0-Android-debug.apk) | Install over the existing app; do not uninstall or clear its data. |
+| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.24.0/CozyKingdoms-v0.24.0-Windows-Client.zip) | Extract all files into a writable folder. Run CozyKingdoms.exe and keep the EXE, console companion, and PCK together. |
+| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.24.0/CozyKingdoms-v0.24.0-Android-debug.apk) | Install over your existing app; do not uninstall or clear data. Back up important saves. |
 
-[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.21.0-playtest.2) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.21.0-playtest.2/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
+[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.24.0) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.24.0/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
 
-## Play multiplayer
+## Multiplayer
+Use matching 0.24.0 clients. Windows supports both 5×5 Campaign and Single Map hosting. Choose **Host Game** to start a server and play automatically, or **Host without joining** to leave a server running while you are away. Use Server Hosting to review the host dashboard; Leave Game (Keep Server Running) disconnects your character without stopping the server. Keep the PC awake and the server window running. Save and Return to Menu shuts down the server safely.
 
-Open Cozy Kingdoms and choose **Multiplayer > Host Game**. The Windows game starts the local Stage 10 server and opens a connected client. Keep the host window open while playing, then use **Save and Return to Menu** before closing it.
+Choose **Join Game** to browse servers. Advanced connection settings supports direct join. Internet hosts still need appropriate inbound UDP 17174 routing; there is no relay or automatic port forwarding.
 
-Choose **Multiplayer > Join Game** to browse public and local campaigns, see player counts, and join one. The last successful connection remains available as a recent server. **Advanced connection settings** supports direct entry. Internet hosts still need inbound UDP 17174 routing; there is no relay or automatic port forwarding.
+## Known limits
+The campaign allows at most five simultaneously loaded native regions. Concurrent cold-region crossings under heavy multiplayer load can still stall loading. Smaller localhost tests passed, but real internet multiplayer and physical Android gameplay remain unverified. See the release notes. Preserve backups.
 
-The older v0.19.0 dedicated-server ZIP belongs to the older playtest flow. Use matching v0.21.0 games for a Stage 10 campaign. Keep real saves and backups; this update does not delete them.
-
-## Release scope
-
-This build includes the Stage 9/10 campaign, border reinforcement logic, public and local server browsing, recent Android controls and other game updates. Standard Godot Windows and Android exports completed. The custom hardware safeguard system was removed from the source project. The NPC routing fix, wall-to-cliff placement, directory hosting and joining, released-binary multiplayer behavior and physical Android gameplay still need manual verification.
-
-Android package `com.jmthacker1990.cozykingdoms` retains its previous signing certificate, with versionCode 210. Windows binaries are unsigned. Source code is maintained in a separate private repository.
+The Android package com.jmthacker1990.cozykingdoms retains its signing certificate (version code 240). Windows binaries are unsigned. Source is maintained in a separate private repository.
