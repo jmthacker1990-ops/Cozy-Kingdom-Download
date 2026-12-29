@@ -1,6 +1,6 @@
 # Cozy Kingdoms
 
-**Current release: v0.28.1 — Field Guide & Fishing Progression**
+**Current release: v0.28.11 — Walls & Server Administration**
 
 ## Play in your browser
 
@@ -12,9 +12,9 @@ Open the same link on PC or mobile. Refresh to receive updates. No app installat
 
 | Download | What to do |
 |---|---|
-| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.1/CozyKingdoms-v0.28.1-Windows-Client.zip) | Extract all files to a writable folder, then run CozyKingdoms.exe. Keep the EXE, console companion and PCK together. |
-| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.1/CozyKingdoms-v0.28.1-Android-debug.apk) | Install over the existing official app; do not uninstall or clear its data. |
+| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.11/CozyKingdoms-v0.28.11-Windows-Client.zip) | Extract all files to a writable folder, then run CozyKingdoms.exe. Keep the EXE, console companion and PCK together. |
+| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.11/CozyKingdoms-v0.28.11-Android-debug.apk) | Install over the existing official app; do not uninstall or clear its data. |
 
-[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.28.1) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.1/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
+[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.28.11) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.28.11/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
 
 The official campaign supports up to eight simultaneous players across clients. Browser access may pause when daily game traffic reaches its safety limit; the native server continues running. Source code remains in a separate private repository.
