@@ -1,6 +1,6 @@
 # Cozy Kingdoms
 
-**Current release: v0.26.0 — Sunlit & Browser Beta**
+**Current release: v0.27.0 — Open Region Construction**
 
 ## Play in your browser
 
@@ -12,9 +12,9 @@ Open the same link on PC or mobile. Refresh to receive updates. No app installat
 
 | Download | What to do |
 |---|---|
-| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.26.0/CozyKingdoms-v0.26.0-Windows-Client.zip) | Extract all files to a writable folder, then run CozyKingdoms.exe. Keep the EXE, console companion and PCK together. |
-| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.26.0/CozyKingdoms-v0.26.0-Android-debug.apk) | Install over the existing official app; do not uninstall or clear its data. |
+| [Windows client ZIP](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.27.0/CozyKingdoms-v0.27.0-Windows-Client.zip) | Extract all files to a writable folder, then run CozyKingdoms.exe. Keep the EXE, console companion and PCK together. |
+| [Android APK (ARM64)](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.27.0/CozyKingdoms-v0.27.0-Android-debug.apk) | Install over the existing official app; do not uninstall or clear its data. |
 
-[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.26.0) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.26.0/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
+[Release notes](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/tag/v0.27.0) · [Checksums](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases/download/v0.27.0/SHA256SUMS.txt) · [Previous releases](https://github.com/jmthacker1990-ops/Cozy-Kingdom-Download/releases)
 
 The official campaign supports up to eight simultaneous players across clients. Browser access may pause when daily game traffic reaches its safety limit; the native server continues running. Source code remains in a separate private repository.
